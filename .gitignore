@@ -7,3 +7,6 @@ __pycache__/
 Feature_Engineering/outputs/
 fbref_data/
 *.csv
+**/__pycache__/
+**/*.pyc
+**/fbref_data/
