@@ -4,9 +4,9 @@ __pycache__/
 .DS_Store
 
 # Data/output
-Feature_Engineering/outputs/
 fbref_data/
-*.csv
+!Matches_to_Predict/soccer_matches.csv
+!Feature_Engineering/outputs/
 **/__pycache__/
 **/*.pyc
 **/fbref_data/

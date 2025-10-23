@@ -1,0 +1,319 @@
+timestamp,league,home_team,away_team,commence_time,markets,bookmaker_count,h2h_bookmakers
+2025-10-23T01:18:06.464661,Bundesliga - Germany,Werder Bremen,Union Berlin,2025-10-24T18:30:00Z,,,
+2025-10-23T01:18:06.464661,Bundesliga - Germany,TSG Hoffenheim,1. FC Heidenheim,2025-10-25T13:30:00Z,,,
+2025-10-23T01:18:06.464661,Bundesliga - Germany,Augsburg,RB Leipzig,2025-10-25T13:30:00Z,,,
+2025-10-23T01:18:06.464661,Bundesliga - Germany,Borussia Monchengladbach,Bayern Munich,2025-10-25T13:30:00Z,,,
+2025-10-23T01:18:06.464661,Bundesliga - Germany,Eintracht Frankfurt,FC St. Pauli,2025-10-25T13:30:00Z,,,
+2025-10-23T01:18:06.464661,Bundesliga - Germany,Hamburger SV,VfL Wolfsburg,2025-10-25T13:30:00Z,,,
+2025-10-23T01:18:06.464661,Bundesliga - Germany,Borussia Dortmund,1. FC Köln,2025-10-25T16:30:00Z,,,
+2025-10-23T01:18:06.464661,Bundesliga - Germany,Bayer Leverkusen,SC Freiburg,2025-10-26T14:30:00Z,,,
+2025-10-23T01:18:06.464661,Bundesliga - Germany,VfB Stuttgart,FSV Mainz 05,2025-10-26T16:30:00Z,,,
+2025-10-23T01:18:06.464661,Bundesliga - Germany,Augsburg,Borussia Dortmund,2025-10-31T19:30:00Z,,,
+2025-10-23T01:18:06.464661,Bundesliga - Germany,1. FC Heidenheim,Eintracht Frankfurt,2025-11-01T14:30:00Z,,,
+2025-10-23T01:18:06.464661,Bundesliga - Germany,FC St. Pauli,Borussia Monchengladbach,2025-11-01T14:30:00Z,,,
+2025-10-23T01:18:06.464661,Bundesliga - Germany,FSV Mainz 05,Werder Bremen,2025-11-01T14:30:00Z,,,
+2025-10-23T01:18:06.464661,Bundesliga - Germany,RB Leipzig,VfB Stuttgart,2025-11-01T14:30:00Z,,,
+2025-10-23T01:18:06.464661,Bundesliga - Germany,Union Berlin,SC Freiburg,2025-11-01T14:30:00Z,,,
+2025-10-23T01:18:06.464661,Bundesliga - Germany,Bayern Munich,Bayer Leverkusen,2025-11-01T17:30:00Z,,,
+2025-10-23T01:18:06.464661,Bundesliga - Germany,1. FC Köln,Hamburger SV,2025-11-02T14:30:00Z,,,
+2025-10-23T01:18:06.464661,Bundesliga - Germany,VfL Wolfsburg,TSG Hoffenheim,2025-11-02T16:30:00Z,,,
+2025-10-23T01:18:06.464661,LaLiga - Spain,Real Sociedad,Sevilla,2025-10-24T19:00:00Z,,,
+2025-10-23T01:18:06.464661,LaLiga - Spain,Girona,Oviedo,2025-10-25T12:00:00Z,,,
+2025-10-23T01:18:06.464661,LaLiga - Spain,Espanyol,Elche CF,2025-10-25T14:15:00Z,,,
+2025-10-23T01:18:06.464661,LaLiga - Spain,Athletic Bilbao,Getafe,2025-10-25T16:30:00Z,,,
+2025-10-23T01:18:06.464661,LaLiga - Spain,Valencia,Villarreal,2025-10-25T19:00:00Z,,,
+2025-10-23T01:18:06.464661,LaLiga - Spain,Mallorca,Levante,2025-10-26T13:00:00Z,,,
+2025-10-23T01:18:06.464661,LaLiga - Spain,Real Madrid,Barcelona,2025-10-26T15:15:00Z,,,
+2025-10-23T01:18:06.464661,LaLiga - Spain,CA Osasuna,Celta Vigo,2025-10-26T17:30:00Z,,,
+2025-10-23T01:18:06.464661,LaLiga - Spain,Rayo Vallecano,Alavés,2025-10-26T20:00:00Z,,,
+2025-10-23T01:18:06.464661,LaLiga - Spain,Real Betis,Atlético Madrid,2025-10-27T20:00:00Z,,,
+2025-10-23T01:18:06.464661,LaLiga - Spain,Getafe,Girona,2025-10-31T20:00:00Z,,,
+2025-10-23T01:18:06.464661,LaLiga - Spain,Villarreal,Rayo Vallecano,2025-11-01T13:00:00Z,,,
+2025-10-23T01:18:06.464661,LaLiga - Spain,Atlético Madrid,Sevilla,2025-11-01T15:15:00Z,,,
+2025-10-23T01:18:06.464661,LaLiga - Spain,Real Sociedad,Athletic Bilbao,2025-11-01T17:30:00Z,,,
+2025-10-23T01:18:06.464661,LaLiga - Spain,Real Madrid,Valencia,2025-11-01T20:00:00Z,,,
+2025-10-23T01:18:06.464661,LaLiga - Spain,Levante,Celta Vigo,2025-11-02T13:00:00Z,,,
+2025-10-23T01:18:06.464661,LaLiga - Spain,Alavés,Espanyol,2025-11-02T15:15:00Z,,,
+2025-10-23T01:18:06.464661,LaLiga - Spain,Barcelona,Elche CF,2025-11-02T17:30:00Z,,,
+2025-10-23T01:18:06.464661,LaLiga - Spain,Real Betis,Mallorca,2025-11-02T20:00:00Z,,,
+2025-10-23T01:18:06.464661,LaLiga - Spain,Oviedo,CA Osasuna,2025-11-03T20:00:00Z,,,
+2025-10-23T01:18:06.464661,Serie A - Italy,AC Milan,Pisa,2025-10-24T18:45:00Z,,,
+2025-10-23T01:18:06.464661,Serie A - Italy,Parma,Como,2025-10-25T13:00:00Z,,,
+2025-10-23T01:18:06.464661,Serie A - Italy,Udinese,Lecce,2025-10-25T13:00:00Z,,,
+2025-10-23T01:18:06.464661,Serie A - Italy,Napoli,Inter Milan,2025-10-25T16:00:00Z,,,
+2025-10-23T01:18:06.464661,Serie A - Italy,Cremonese,Atalanta BC,2025-10-25T18:45:00Z,,,
+2025-10-23T01:18:06.464661,Serie A - Italy,Torino,Genoa,2025-10-26T11:30:00Z,,,
+2025-10-23T01:18:06.464661,Serie A - Italy,Sassuolo,AS Roma,2025-10-26T14:00:00Z,,,
+2025-10-23T01:18:06.464661,Serie A - Italy,Hellas Verona,Cagliari,2025-10-26T14:00:00Z,,,
+2025-10-23T01:18:06.464661,Serie A - Italy,Fiorentina,Bologna,2025-10-26T17:00:00Z,,,
+2025-10-23T01:18:06.464661,Serie A - Italy,Lazio,Juventus,2025-10-26T19:45:00Z,,,
+2025-10-23T01:18:06.464661,Serie A - Italy,Lecce,Napoli,2025-10-28T17:30:00Z,,,
+2025-10-23T01:18:06.464661,Serie A - Italy,Atalanta BC,AC Milan,2025-10-28T19:45:00Z,,,
+2025-10-23T01:18:06.464661,Serie A - Italy,Atalanta BC,AC Milan,2025-10-29T13:00:00Z,,,
+2025-10-23T01:18:06.464661,Serie A - Italy,AS Roma,Parma,2025-10-29T17:30:00Z,,,
+2025-10-23T01:18:06.464661,Serie A - Italy,Como,Hellas Verona,2025-10-29T17:30:00Z,,,
+2025-10-23T01:18:06.464661,Serie A - Italy,Juventus,Udinese,2025-10-29T17:30:00Z,,,
+2025-10-23T01:18:06.464661,Serie A - Italy,Bologna,Torino,2025-10-29T19:45:00Z,,,
+2025-10-23T01:18:06.464661,Serie A - Italy,Genoa,Cremonese,2025-10-29T19:45:00Z,,,
+2025-10-23T01:18:06.464661,Serie A - Italy,Inter Milan,Fiorentina,2025-10-29T19:45:00Z,,,
+2025-10-23T01:18:06.464661,Serie A - Italy,Cagliari,Sassuolo,2025-10-30T17:30:00Z,,,
+2025-10-23T01:18:06.464661,Serie A - Italy,Pisa,Lazio,2025-10-30T19:45:00Z,,,
+2025-10-23T01:18:06.464661,Premier League - England,Leeds United,West Ham United,2025-10-24T19:00:00Z,,,
+2025-10-23T01:18:06.464661,Premier League - England,Chelsea,Sunderland,2025-10-25T14:00:00Z,,,
+2025-10-23T01:18:06.464661,Premier League - England,Newcastle United,Fulham,2025-10-25T14:00:00Z,,,
+2025-10-23T01:18:06.464661,Premier League - England,Manchester United,Brighton and Hove Albion,2025-10-25T16:30:00Z,,,
+2025-10-23T01:18:06.464661,Premier League - England,Brentford,Liverpool,2025-10-25T19:00:00Z,,,
+2025-10-23T01:18:06.464661,Premier League - England,Arsenal,Crystal Palace,2025-10-26T14:00:00Z,,,
+2025-10-23T01:18:06.464661,Premier League - England,Aston Villa,Manchester City,2025-10-26T14:00:00Z,,,
+2025-10-23T01:18:06.464661,Premier League - England,Bournemouth,Nottingham Forest,2025-10-26T14:00:00Z,,,
+2025-10-23T01:18:06.464661,Premier League - England,Wolverhampton Wanderers,Burnley,2025-10-26T14:00:00Z,,,
+2025-10-23T01:18:06.464661,Premier League - England,Everton,Tottenham Hotspur,2025-10-26T16:30:00Z,,,
+2025-10-23T01:18:06.464661,Premier League - England,Burnley,Arsenal,2025-11-01T15:00:00Z,,,
+2025-10-23T01:18:06.464661,Premier League - England,Crystal Palace,Brentford,2025-11-01T15:00:00Z,,,
+2025-10-23T01:18:06.464661,Premier League - England,Brighton and Hove Albion,Leeds United,2025-11-01T15:00:00Z,,,
+2025-10-23T01:18:06.464661,Premier League - England,Fulham,Wolverhampton Wanderers,2025-11-01T15:00:00Z,,,
+2025-10-23T01:18:06.464661,Premier League - England,Nottingham Forest,Manchester United,2025-11-01T15:00:00Z,,,
+2025-10-23T01:18:06.464661,Premier League - England,Tottenham Hotspur,Chelsea,2025-11-01T17:30:00Z,,,
+2025-10-23T01:18:06.464661,Premier League - England,Liverpool,Aston Villa,2025-11-01T20:00:00Z,,,
+2025-10-23T01:18:06.464661,Premier League - England,West Ham United,Newcastle United,2025-11-02T14:00:00Z,,,
+2025-10-23T01:18:06.464661,Premier League - England,Manchester City,Bournemouth,2025-11-02T16:30:00Z,,,
+2025-10-23T01:18:06.464661,Premier League - England,Sunderland,Everton,2025-11-03T20:00:00Z,,,
+2025-10-23T01:18:06.464661,Liga Portugal - Portugal,Alverca,Gil Vicente,2025-10-24T19:15:00Z,,,
+2025-10-23T01:18:06.464661,Liga Portugal - Portugal,Santa Clara,AVS Futebol SAD,2025-10-25T17:00:00Z,,,
+2025-10-23T01:18:06.464661,Liga Portugal - Portugal,Benfica,Arouca,2025-10-25T19:30:00Z,,,
+2025-10-23T01:18:06.464661,Liga Portugal - Portugal,CF Estrela,Rio Ave FC,2025-10-25T19:30:00Z,,,
+2025-10-23T01:18:06.464661,Liga Portugal - Portugal,Estoril,Nacional,2025-10-26T15:30:00Z,,,
+2025-10-23T01:18:06.464661,Liga Portugal - Portugal,Famalicão,Vitória SC,2025-10-26T15:30:00Z,,,
+2025-10-23T01:18:06.464661,Liga Portugal - Portugal,Tondela,Sporting Lisbon,2025-10-26T18:00:00Z,,,
+2025-10-23T01:18:06.464661,Liga Portugal - Portugal,Braga,Casa Pia,2025-10-26T20:30:00Z,,,
+2025-10-23T01:18:06.464661,Liga Portugal - Portugal,Moreirense FC,FC Porto,2025-10-27T20:15:00Z,,,
+2025-10-23T01:18:06.464661,Ligue 1 - France,Paris FC,Nantes,2025-10-24T18:45:00Z,,,
+2025-10-23T01:18:06.464661,Ligue 1 - France,Brest,Paris Saint Germain,2025-10-25T15:00:00Z,,,
+2025-10-23T01:18:06.464661,Ligue 1 - France,AS Monaco,Toulouse,2025-10-25T17:00:00Z,,,
+2025-10-23T01:18:06.464661,Ligue 1 - France,RC Lens,Marseille,2025-10-25T19:05:00Z,,,
+2025-10-23T01:18:06.464661,Ligue 1 - France,Lille,Metz,2025-10-26T14:00:00Z,,,
+2025-10-23T01:18:06.464661,Ligue 1 - France,Angers,Lorient,2025-10-26T16:15:00Z,,,
+2025-10-23T01:18:06.464661,Ligue 1 - France,Auxerre,Le Havre,2025-10-26T16:15:00Z,,,
+2025-10-23T01:18:06.464661,Ligue 1 - France,Rennes,Nice,2025-10-26T16:15:00Z,,,
+2025-10-23T01:18:06.464661,Ligue 1 - France,Lyon,Strasbourg,2025-10-26T19:45:00Z,,,
+2025-10-23T01:18:06.464661,Ligue 1 - France,Le Havre,Brest,2025-10-29T18:00:00Z,,,
+2025-10-23T01:18:06.464661,Ligue 1 - France,Nice,Lille,2025-10-29T18:00:00Z,,,
+2025-10-23T01:18:06.464661,Ligue 1 - France,Lorient,Paris Saint Germain,2025-10-29T18:00:00Z,,,
+2025-10-23T01:18:06.464661,Ligue 1 - France,Metz,RC Lens,2025-10-29T18:00:00Z,,,
+2025-10-23T01:18:06.464661,Ligue 1 - France,Nantes,AS Monaco,2025-10-29T20:05:00Z,,,
+2025-10-23T01:18:06.464661,Ligue 1 - France,Marseille,Angers,2025-10-29T20:05:00Z,,,
+2025-10-23T01:18:06.464661,Ligue 1 - France,Strasbourg,Auxerre,2025-10-29T20:05:00Z,,,
+2025-10-23T01:18:06.464661,Ligue 1 - France,Paris FC,Lyon,2025-10-29T20:05:00Z,,,
+2025-10-23T01:18:06.464661,Ligue 1 - France,Toulouse,Rennes,2025-10-29T20:05:00Z,,,
+2025-10-23T01:24:46.836174,Bundesliga - Germany,Werder Bremen,Union Berlin,2025-10-24T18:30:00Z,h2h,5.0,5.0
+2025-10-23T01:24:46.836174,Bundesliga - Germany,TSG Hoffenheim,1. FC Heidenheim,2025-10-25T13:30:00Z,h2h,5.0,5.0
+2025-10-23T01:24:46.836174,Bundesliga - Germany,Augsburg,RB Leipzig,2025-10-25T13:30:00Z,h2h,5.0,5.0
+2025-10-23T01:24:46.836174,Bundesliga - Germany,Borussia Monchengladbach,Bayern Munich,2025-10-25T13:30:00Z,h2h,5.0,5.0
+2025-10-23T01:24:46.836174,Bundesliga - Germany,Eintracht Frankfurt,FC St. Pauli,2025-10-25T13:30:00Z,h2h,5.0,5.0
+2025-10-23T01:24:46.836174,Bundesliga - Germany,Hamburger SV,VfL Wolfsburg,2025-10-25T13:30:00Z,h2h,5.0,5.0
+2025-10-23T01:24:46.836174,Bundesliga - Germany,Borussia Dortmund,1. FC Köln,2025-10-25T16:30:00Z,h2h,5.0,5.0
+2025-10-23T01:24:46.836174,Bundesliga - Germany,Bayer Leverkusen,SC Freiburg,2025-10-26T14:30:00Z,h2h,5.0,5.0
+2025-10-23T01:24:46.836174,Bundesliga - Germany,VfB Stuttgart,FSV Mainz 05,2025-10-26T16:30:00Z,h2h,5.0,5.0
+2025-10-23T01:24:46.836174,Bundesliga - Germany,Augsburg,Borussia Dortmund,2025-10-31T19:30:00Z,h2h,5.0,5.0
+2025-10-23T01:24:46.836174,Bundesliga - Germany,1. FC Heidenheim,Eintracht Frankfurt,2025-11-01T14:30:00Z,h2h,5.0,5.0
+2025-10-23T01:24:46.836174,Bundesliga - Germany,FC St. Pauli,Borussia Monchengladbach,2025-11-01T14:30:00Z,h2h,5.0,5.0
+2025-10-23T01:24:46.836174,Bundesliga - Germany,FSV Mainz 05,Werder Bremen,2025-11-01T14:30:00Z,h2h,5.0,5.0
+2025-10-23T01:24:46.836174,Bundesliga - Germany,RB Leipzig,VfB Stuttgart,2025-11-01T14:30:00Z,h2h,5.0,5.0
+2025-10-23T01:24:46.836174,Bundesliga - Germany,Union Berlin,SC Freiburg,2025-11-01T14:30:00Z,h2h,5.0,5.0
+2025-10-23T01:24:46.836174,Bundesliga - Germany,Bayern Munich,Bayer Leverkusen,2025-11-01T17:30:00Z,h2h,5.0,5.0
+2025-10-23T01:24:46.836174,Bundesliga - Germany,1. FC Köln,Hamburger SV,2025-11-02T14:30:00Z,h2h,4.0,4.0
+2025-10-23T01:24:46.836174,Bundesliga - Germany,VfL Wolfsburg,TSG Hoffenheim,2025-11-02T16:30:00Z,h2h,4.0,4.0
+2025-10-23T01:24:46.836174,LaLiga - Spain,Real Sociedad,Sevilla,2025-10-24T19:00:00Z,h2h,5.0,5.0
+2025-10-23T01:24:46.836174,LaLiga - Spain,Girona,Oviedo,2025-10-25T12:00:00Z,h2h,5.0,5.0
+2025-10-23T01:24:46.836174,LaLiga - Spain,Espanyol,Elche CF,2025-10-25T14:15:00Z,h2h,5.0,5.0
+2025-10-23T01:24:46.836174,LaLiga - Spain,Athletic Bilbao,Getafe,2025-10-25T16:30:00Z,h2h,5.0,5.0
+2025-10-23T01:24:46.836174,LaLiga - Spain,Valencia,Villarreal,2025-10-25T19:00:00Z,h2h,5.0,5.0
+2025-10-23T01:24:46.836174,LaLiga - Spain,Mallorca,Levante,2025-10-26T13:00:00Z,h2h,5.0,5.0
+2025-10-23T01:24:46.836174,LaLiga - Spain,Real Madrid,Barcelona,2025-10-26T15:15:00Z,h2h,5.0,5.0
+2025-10-23T01:24:46.836174,LaLiga - Spain,CA Osasuna,Celta Vigo,2025-10-26T17:30:00Z,h2h,5.0,5.0
+2025-10-23T01:24:46.836174,LaLiga - Spain,Rayo Vallecano,Alavés,2025-10-26T20:00:00Z,h2h,5.0,5.0
+2025-10-23T01:24:46.836174,LaLiga - Spain,Real Betis,Atlético Madrid,2025-10-27T20:00:00Z,h2h,5.0,5.0
+2025-10-23T01:24:46.836174,LaLiga - Spain,Getafe,Girona,2025-10-31T20:00:00Z,h2h,4.0,4.0
+2025-10-23T01:24:46.836174,LaLiga - Spain,Villarreal,Rayo Vallecano,2025-11-01T13:00:00Z,h2h,2.0,2.0
+2025-10-23T01:24:46.836174,LaLiga - Spain,Atlético Madrid,Sevilla,2025-11-01T15:15:00Z,h2h,3.0,3.0
+2025-10-23T01:24:46.836174,LaLiga - Spain,Real Sociedad,Athletic Bilbao,2025-11-01T17:30:00Z,h2h,3.0,3.0
+2025-10-23T01:24:46.836174,LaLiga - Spain,Real Madrid,Valencia,2025-11-01T20:00:00Z,h2h,4.0,4.0
+2025-10-23T01:24:46.836174,LaLiga - Spain,Levante,Celta Vigo,2025-11-02T13:00:00Z,h2h,4.0,4.0
+2025-10-23T01:24:46.836174,LaLiga - Spain,Alavés,Espanyol,2025-11-02T15:15:00Z,h2h,4.0,4.0
+2025-10-23T01:24:46.836174,LaLiga - Spain,Barcelona,Elche CF,2025-11-02T17:30:00Z,h2h,4.0,4.0
+2025-10-23T01:24:46.836174,LaLiga - Spain,Real Betis,Mallorca,2025-11-02T20:00:00Z,h2h,4.0,4.0
+2025-10-23T01:24:46.836174,LaLiga - Spain,Oviedo,CA Osasuna,2025-11-03T20:00:00Z,h2h,3.0,3.0
+2025-10-23T01:24:46.836174,Serie A - Italy,AC Milan,Pisa,2025-10-24T18:45:00Z,h2h,4.0,4.0
+2025-10-23T01:24:46.836174,Serie A - Italy,Parma,Como,2025-10-25T13:00:00Z,h2h,4.0,4.0
+2025-10-23T01:24:46.836174,Serie A - Italy,Udinese,Lecce,2025-10-25T13:00:00Z,h2h,4.0,4.0
+2025-10-23T01:24:46.836174,Serie A - Italy,Napoli,Inter Milan,2025-10-25T16:00:00Z,h2h,4.0,4.0
+2025-10-23T01:24:46.836174,Serie A - Italy,Cremonese,Atalanta BC,2025-10-25T18:45:00Z,h2h,4.0,4.0
+2025-10-23T01:24:46.836174,Serie A - Italy,Torino,Genoa,2025-10-26T11:30:00Z,h2h,4.0,4.0
+2025-10-23T01:24:46.836174,Serie A - Italy,Sassuolo,AS Roma,2025-10-26T14:00:00Z,h2h,4.0,4.0
+2025-10-23T01:24:46.836174,Serie A - Italy,Hellas Verona,Cagliari,2025-10-26T14:00:00Z,h2h,4.0,4.0
+2025-10-23T01:24:46.836174,Serie A - Italy,Fiorentina,Bologna,2025-10-26T17:00:00Z,h2h,4.0,4.0
+2025-10-23T01:24:46.836174,Serie A - Italy,Lazio,Juventus,2025-10-26T19:45:00Z,h2h,4.0,4.0
+2025-10-23T01:24:46.836174,Serie A - Italy,Lecce,Napoli,2025-10-28T17:30:00Z,h2h,4.0,4.0
+2025-10-23T01:24:46.836174,Serie A - Italy,Atalanta BC,AC Milan,2025-10-28T19:45:00Z,h2h,3.0,3.0
+2025-10-23T01:24:46.836174,Serie A - Italy,Atalanta BC,AC Milan,2025-10-29T13:00:00Z,h2h,1.0,1.0
+2025-10-23T01:24:46.836174,Serie A - Italy,AS Roma,Parma,2025-10-29T17:30:00Z,h2h,4.0,4.0
+2025-10-23T01:24:46.836174,Serie A - Italy,Como,Hellas Verona,2025-10-29T17:30:00Z,h2h,3.0,3.0
+2025-10-23T01:24:46.836174,Serie A - Italy,Juventus,Udinese,2025-10-29T17:30:00Z,h2h,4.0,4.0
+2025-10-23T01:24:46.836174,Serie A - Italy,Bologna,Torino,2025-10-29T19:45:00Z,h2h,3.0,3.0
+2025-10-23T01:24:46.836174,Serie A - Italy,Genoa,Cremonese,2025-10-29T19:45:00Z,h2h,4.0,4.0
+2025-10-23T01:24:46.836174,Serie A - Italy,Inter Milan,Fiorentina,2025-10-29T19:45:00Z,h2h,4.0,4.0
+2025-10-23T01:24:46.836174,Serie A - Italy,Cagliari,Sassuolo,2025-10-30T17:30:00Z,h2h,4.0,4.0
+2025-10-23T01:24:46.836174,Serie A - Italy,Pisa,Lazio,2025-10-30T19:45:00Z,h2h,2.0,2.0
+2025-10-23T01:24:46.836174,Premier League - England,Leeds United,West Ham United,2025-10-24T19:00:00Z,h2h,5.0,5.0
+2025-10-23T01:24:46.836174,Premier League - England,Chelsea,Sunderland,2025-10-25T14:00:00Z,h2h,5.0,5.0
+2025-10-23T01:24:46.836174,Premier League - England,Newcastle United,Fulham,2025-10-25T14:00:00Z,h2h,5.0,5.0
+2025-10-23T01:24:46.836174,Premier League - England,Manchester United,Brighton and Hove Albion,2025-10-25T16:30:00Z,h2h,5.0,5.0
+2025-10-23T01:24:46.836174,Premier League - England,Brentford,Liverpool,2025-10-25T19:00:00Z,h2h,5.0,5.0
+2025-10-23T01:24:46.836174,Premier League - England,Arsenal,Crystal Palace,2025-10-26T14:00:00Z,h2h,5.0,5.0
+2025-10-23T01:24:46.836174,Premier League - England,Aston Villa,Manchester City,2025-10-26T14:00:00Z,h2h,5.0,5.0
+2025-10-23T01:24:46.836174,Premier League - England,Bournemouth,Nottingham Forest,2025-10-26T14:00:00Z,h2h,5.0,5.0
+2025-10-23T01:24:46.836174,Premier League - England,Wolverhampton Wanderers,Burnley,2025-10-26T14:00:00Z,h2h,5.0,5.0
+2025-10-23T01:24:46.836174,Premier League - England,Everton,Tottenham Hotspur,2025-10-26T16:30:00Z,h2h,5.0,5.0
+2025-10-23T01:24:46.836174,Premier League - England,Burnley,Arsenal,2025-11-01T15:00:00Z,h2h,5.0,5.0
+2025-10-23T01:24:46.836174,Premier League - England,Crystal Palace,Brentford,2025-11-01T15:00:00Z,h2h,5.0,5.0
+2025-10-23T01:24:46.836174,Premier League - England,Brighton and Hove Albion,Leeds United,2025-11-01T15:00:00Z,h2h,5.0,5.0
+2025-10-23T01:24:46.836174,Premier League - England,Fulham,Wolverhampton Wanderers,2025-11-01T15:00:00Z,h2h,5.0,5.0
+2025-10-23T01:24:46.836174,Premier League - England,Nottingham Forest,Manchester United,2025-11-01T15:00:00Z,h2h,5.0,5.0
+2025-10-23T01:24:46.836174,Premier League - England,Tottenham Hotspur,Chelsea,2025-11-01T17:30:00Z,h2h,5.0,5.0
+2025-10-23T01:24:46.836174,Premier League - England,Liverpool,Aston Villa,2025-11-01T20:00:00Z,h2h,5.0,5.0
+2025-10-23T01:24:46.836174,Premier League - England,West Ham United,Newcastle United,2025-11-02T14:00:00Z,h2h,5.0,5.0
+2025-10-23T01:24:46.836174,Premier League - England,Manchester City,Bournemouth,2025-11-02T16:30:00Z,h2h,5.0,5.0
+2025-10-23T01:24:46.836174,Premier League - England,Sunderland,Everton,2025-11-03T20:00:00Z,h2h,4.0,4.0
+2025-10-23T01:24:46.836174,Liga Portugal - Portugal,Alverca,Gil Vicente,2025-10-24T19:15:00Z,h2h,4.0,4.0
+2025-10-23T01:24:46.836174,Liga Portugal - Portugal,Santa Clara,AVS Futebol SAD,2025-10-25T17:00:00Z,h2h,4.0,4.0
+2025-10-23T01:24:46.836174,Liga Portugal - Portugal,Benfica,Arouca,2025-10-25T19:30:00Z,h2h,4.0,4.0
+2025-10-23T01:24:46.836174,Liga Portugal - Portugal,CF Estrela,Rio Ave FC,2025-10-25T19:30:00Z,h2h,4.0,4.0
+2025-10-23T01:24:46.836174,Liga Portugal - Portugal,Estoril,Nacional,2025-10-26T15:30:00Z,h2h,4.0,4.0
+2025-10-23T01:24:46.836174,Liga Portugal - Portugal,Famalicão,Vitória SC,2025-10-26T15:30:00Z,h2h,4.0,4.0
+2025-10-23T01:24:46.836174,Liga Portugal - Portugal,Tondela,Sporting Lisbon,2025-10-26T18:00:00Z,h2h,4.0,4.0
+2025-10-23T01:24:46.836174,Liga Portugal - Portugal,Braga,Casa Pia,2025-10-26T20:30:00Z,h2h,4.0,4.0
+2025-10-23T01:24:46.836174,Liga Portugal - Portugal,Moreirense FC,FC Porto,2025-10-27T20:15:00Z,h2h,4.0,4.0
+2025-10-23T01:24:46.836174,Ligue 1 - France,Paris FC,Nantes,2025-10-24T18:45:00Z,h2h,4.0,4.0
+2025-10-23T01:24:46.836174,Ligue 1 - France,Brest,Paris Saint Germain,2025-10-25T15:00:00Z,h2h,4.0,4.0
+2025-10-23T01:24:46.836174,Ligue 1 - France,AS Monaco,Toulouse,2025-10-25T17:00:00Z,h2h,4.0,4.0
+2025-10-23T01:24:46.836174,Ligue 1 - France,RC Lens,Marseille,2025-10-25T19:05:00Z,h2h,4.0,4.0
+2025-10-23T01:24:46.836174,Ligue 1 - France,Lille,Metz,2025-10-26T14:00:00Z,h2h,4.0,4.0
+2025-10-23T01:24:46.836174,Ligue 1 - France,Angers,Lorient,2025-10-26T16:15:00Z,h2h,4.0,4.0
+2025-10-23T01:24:46.836174,Ligue 1 - France,Auxerre,Le Havre,2025-10-26T16:15:00Z,h2h,4.0,4.0
+2025-10-23T01:24:46.836174,Ligue 1 - France,Rennes,Nice,2025-10-26T16:15:00Z,h2h,4.0,4.0
+2025-10-23T01:24:46.836174,Ligue 1 - France,Lyon,Strasbourg,2025-10-26T19:45:00Z,h2h,4.0,4.0
+2025-10-23T01:24:46.836174,Ligue 1 - France,Le Havre,Brest,2025-10-29T18:00:00Z,h2h,4.0,4.0
+2025-10-23T01:24:46.836174,Ligue 1 - France,Nice,Lille,2025-10-29T18:00:00Z,h2h,4.0,4.0
+2025-10-23T01:24:46.836174,Ligue 1 - France,Lorient,Paris Saint Germain,2025-10-29T18:00:00Z,h2h,4.0,4.0
+2025-10-23T01:24:46.836174,Ligue 1 - France,Metz,RC Lens,2025-10-29T18:00:00Z,h2h,4.0,4.0
+2025-10-23T01:24:46.836174,Ligue 1 - France,Nantes,AS Monaco,2025-10-29T20:05:00Z,h2h,4.0,4.0
+2025-10-23T01:24:46.836174,Ligue 1 - France,Marseille,Angers,2025-10-29T20:05:00Z,h2h,4.0,4.0
+2025-10-23T01:24:46.836174,Ligue 1 - France,Strasbourg,Auxerre,2025-10-29T20:05:00Z,h2h,4.0,4.0
+2025-10-23T01:24:46.836174,Ligue 1 - France,Paris FC,Lyon,2025-10-29T20:05:00Z,h2h,4.0,4.0
+2025-10-23T01:24:46.836174,Ligue 1 - France,Toulouse,Rennes,2025-10-29T20:05:00Z,h2h,4.0,4.0
+2025-10-23T01:27:40.064588,Bundesliga - Germany,Werder Bremen,Union Berlin,2025-10-24T18:30:00Z,h2h,5.0,5.0
+2025-10-23T01:27:40.064588,Bundesliga - Germany,TSG Hoffenheim,1. FC Heidenheim,2025-10-25T13:30:00Z,h2h,5.0,5.0
+2025-10-23T01:27:40.064588,Bundesliga - Germany,Augsburg,RB Leipzig,2025-10-25T13:30:00Z,h2h,5.0,5.0
+2025-10-23T01:27:40.064588,Bundesliga - Germany,Borussia Monchengladbach,Bayern Munich,2025-10-25T13:30:00Z,h2h,5.0,5.0
+2025-10-23T01:27:40.064588,Bundesliga - Germany,Eintracht Frankfurt,FC St. Pauli,2025-10-25T13:30:00Z,h2h,5.0,5.0
+2025-10-23T01:27:40.064588,Bundesliga - Germany,Hamburger SV,VfL Wolfsburg,2025-10-25T13:30:00Z,h2h,5.0,5.0
+2025-10-23T01:27:40.064588,Bundesliga - Germany,Borussia Dortmund,1. FC Köln,2025-10-25T16:30:00Z,h2h,5.0,5.0
+2025-10-23T01:27:40.064588,Bundesliga - Germany,Bayer Leverkusen,SC Freiburg,2025-10-26T14:30:00Z,h2h,5.0,5.0
+2025-10-23T01:27:40.064588,Bundesliga - Germany,VfB Stuttgart,FSV Mainz 05,2025-10-26T16:30:00Z,h2h,5.0,5.0
+2025-10-23T01:27:40.064588,Bundesliga - Germany,Augsburg,Borussia Dortmund,2025-10-31T19:30:00Z,h2h,5.0,5.0
+2025-10-23T01:27:40.064588,Bundesliga - Germany,1. FC Heidenheim,Eintracht Frankfurt,2025-11-01T14:30:00Z,h2h,5.0,5.0
+2025-10-23T01:27:40.064588,Bundesliga - Germany,FC St. Pauli,Borussia Monchengladbach,2025-11-01T14:30:00Z,h2h,5.0,5.0
+2025-10-23T01:27:40.064588,Bundesliga - Germany,FSV Mainz 05,Werder Bremen,2025-11-01T14:30:00Z,h2h,5.0,5.0
+2025-10-23T01:27:40.064588,Bundesliga - Germany,RB Leipzig,VfB Stuttgart,2025-11-01T14:30:00Z,h2h,5.0,5.0
+2025-10-23T01:27:40.064588,Bundesliga - Germany,Union Berlin,SC Freiburg,2025-11-01T14:30:00Z,h2h,5.0,5.0
+2025-10-23T01:27:40.064588,Bundesliga - Germany,Bayern Munich,Bayer Leverkusen,2025-11-01T17:30:00Z,h2h,5.0,5.0
+2025-10-23T01:27:40.064588,Bundesliga - Germany,1. FC Köln,Hamburger SV,2025-11-02T14:30:00Z,h2h,4.0,4.0
+2025-10-23T01:27:40.064588,Bundesliga - Germany,VfL Wolfsburg,TSG Hoffenheim,2025-11-02T16:30:00Z,h2h,4.0,4.0
+2025-10-23T01:27:40.064588,LaLiga - Spain,Real Sociedad,Sevilla,2025-10-24T19:00:00Z,h2h,5.0,5.0
+2025-10-23T01:27:40.064588,LaLiga - Spain,Girona,Oviedo,2025-10-25T12:00:00Z,h2h,5.0,5.0
+2025-10-23T01:27:40.064588,LaLiga - Spain,Espanyol,Elche CF,2025-10-25T14:15:00Z,h2h,5.0,5.0
+2025-10-23T01:27:40.064588,LaLiga - Spain,Athletic Bilbao,Getafe,2025-10-25T16:30:00Z,h2h,5.0,5.0
+2025-10-23T01:27:40.064588,LaLiga - Spain,Valencia,Villarreal,2025-10-25T19:00:00Z,h2h,5.0,5.0
+2025-10-23T01:27:40.064588,LaLiga - Spain,Mallorca,Levante,2025-10-26T13:00:00Z,h2h,5.0,5.0
+2025-10-23T01:27:40.064588,LaLiga - Spain,Real Madrid,Barcelona,2025-10-26T15:15:00Z,h2h,5.0,5.0
+2025-10-23T01:27:40.064588,LaLiga - Spain,CA Osasuna,Celta Vigo,2025-10-26T17:30:00Z,h2h,5.0,5.0
+2025-10-23T01:27:40.064588,LaLiga - Spain,Rayo Vallecano,Alavés,2025-10-26T20:00:00Z,h2h,5.0,5.0
+2025-10-23T01:27:40.064588,LaLiga - Spain,Real Betis,Atlético Madrid,2025-10-27T20:00:00Z,h2h,5.0,5.0
+2025-10-23T01:27:40.064588,LaLiga - Spain,Getafe,Girona,2025-10-31T20:00:00Z,h2h,4.0,4.0
+2025-10-23T01:27:40.064588,LaLiga - Spain,Villarreal,Rayo Vallecano,2025-11-01T13:00:00Z,h2h,2.0,2.0
+2025-10-23T01:27:40.064588,LaLiga - Spain,Atlético Madrid,Sevilla,2025-11-01T15:15:00Z,h2h,3.0,3.0
+2025-10-23T01:27:40.064588,LaLiga - Spain,Real Sociedad,Athletic Bilbao,2025-11-01T17:30:00Z,h2h,3.0,3.0
+2025-10-23T01:27:40.064588,LaLiga - Spain,Real Madrid,Valencia,2025-11-01T20:00:00Z,h2h,4.0,4.0
+2025-10-23T01:27:40.064588,LaLiga - Spain,Levante,Celta Vigo,2025-11-02T13:00:00Z,h2h,4.0,4.0
+2025-10-23T01:27:40.064588,LaLiga - Spain,Alavés,Espanyol,2025-11-02T15:15:00Z,h2h,4.0,4.0
+2025-10-23T01:27:40.064588,LaLiga - Spain,Barcelona,Elche CF,2025-11-02T17:30:00Z,h2h,4.0,4.0
+2025-10-23T01:27:40.064588,LaLiga - Spain,Real Betis,Mallorca,2025-11-02T20:00:00Z,h2h,4.0,4.0
+2025-10-23T01:27:40.064588,LaLiga - Spain,Oviedo,CA Osasuna,2025-11-03T20:00:00Z,h2h,3.0,3.0
+2025-10-23T01:27:40.064588,Serie A - Italy,AC Milan,Pisa,2025-10-24T18:45:00Z,h2h,4.0,4.0
+2025-10-23T01:27:40.064588,Serie A - Italy,Parma,Como,2025-10-25T13:00:00Z,h2h,4.0,4.0
+2025-10-23T01:27:40.064588,Serie A - Italy,Udinese,Lecce,2025-10-25T13:00:00Z,h2h,4.0,4.0
+2025-10-23T01:27:40.064588,Serie A - Italy,Napoli,Inter Milan,2025-10-25T16:00:00Z,h2h,4.0,4.0
+2025-10-23T01:27:40.064588,Serie A - Italy,Cremonese,Atalanta BC,2025-10-25T18:45:00Z,h2h,4.0,4.0
+2025-10-23T01:27:40.064588,Serie A - Italy,Torino,Genoa,2025-10-26T11:30:00Z,h2h,4.0,4.0
+2025-10-23T01:27:40.064588,Serie A - Italy,Sassuolo,AS Roma,2025-10-26T14:00:00Z,h2h,4.0,4.0
+2025-10-23T01:27:40.064588,Serie A - Italy,Hellas Verona,Cagliari,2025-10-26T14:00:00Z,h2h,4.0,4.0
+2025-10-23T01:27:40.064588,Serie A - Italy,Fiorentina,Bologna,2025-10-26T17:00:00Z,h2h,4.0,4.0
+2025-10-23T01:27:40.064588,Serie A - Italy,Lazio,Juventus,2025-10-26T19:45:00Z,h2h,4.0,4.0
+2025-10-23T01:27:40.064588,Serie A - Italy,Lecce,Napoli,2025-10-28T17:30:00Z,h2h,4.0,4.0
+2025-10-23T01:27:40.064588,Serie A - Italy,Atalanta BC,AC Milan,2025-10-28T19:45:00Z,h2h,3.0,3.0
+2025-10-23T01:27:40.064588,Serie A - Italy,Atalanta BC,AC Milan,2025-10-29T13:00:00Z,h2h,1.0,1.0
+2025-10-23T01:27:40.064588,Serie A - Italy,AS Roma,Parma,2025-10-29T17:30:00Z,h2h,4.0,4.0
+2025-10-23T01:27:40.064588,Serie A - Italy,Como,Hellas Verona,2025-10-29T17:30:00Z,h2h,3.0,3.0
+2025-10-23T01:27:40.064588,Serie A - Italy,Juventus,Udinese,2025-10-29T17:30:00Z,h2h,4.0,4.0
+2025-10-23T01:27:40.064588,Serie A - Italy,Bologna,Torino,2025-10-29T19:45:00Z,h2h,3.0,3.0
+2025-10-23T01:27:40.064588,Serie A - Italy,Genoa,Cremonese,2025-10-29T19:45:00Z,h2h,4.0,4.0
+2025-10-23T01:27:40.064588,Serie A - Italy,Inter Milan,Fiorentina,2025-10-29T19:45:00Z,h2h,4.0,4.0
+2025-10-23T01:27:40.064588,Serie A - Italy,Cagliari,Sassuolo,2025-10-30T17:30:00Z,h2h,4.0,4.0
+2025-10-23T01:27:40.064588,Serie A - Italy,Pisa,Lazio,2025-10-30T19:45:00Z,h2h,2.0,2.0
+2025-10-23T01:27:40.064588,Premier League - England,Leeds United,West Ham United,2025-10-24T19:00:00Z,h2h,4.0,4.0
+2025-10-23T01:27:40.064588,Premier League - England,Chelsea,Sunderland,2025-10-25T14:00:00Z,h2h,4.0,4.0
+2025-10-23T01:27:40.064588,Premier League - England,Newcastle United,Fulham,2025-10-25T14:00:00Z,h2h,4.0,4.0
+2025-10-23T01:27:40.064588,Premier League - England,Manchester United,Brighton and Hove Albion,2025-10-25T16:30:00Z,h2h,4.0,4.0
+2025-10-23T01:27:40.064588,Premier League - England,Brentford,Liverpool,2025-10-25T19:00:00Z,h2h,4.0,4.0
+2025-10-23T01:27:40.064588,Premier League - England,Arsenal,Crystal Palace,2025-10-26T14:00:00Z,h2h,4.0,4.0
+2025-10-23T01:27:40.064588,Premier League - England,Aston Villa,Manchester City,2025-10-26T14:00:00Z,h2h,4.0,4.0
+2025-10-23T01:27:40.064588,Premier League - England,Bournemouth,Nottingham Forest,2025-10-26T14:00:00Z,h2h,4.0,4.0
+2025-10-23T01:27:40.064588,Premier League - England,Wolverhampton Wanderers,Burnley,2025-10-26T14:00:00Z,h2h,4.0,4.0
+2025-10-23T01:27:40.064588,Premier League - England,Everton,Tottenham Hotspur,2025-10-26T16:30:00Z,h2h,4.0,4.0
+2025-10-23T01:27:40.064588,Premier League - England,Burnley,Arsenal,2025-11-01T15:00:00Z,h2h,4.0,4.0
+2025-10-23T01:27:40.064588,Premier League - England,Crystal Palace,Brentford,2025-11-01T15:00:00Z,h2h,4.0,4.0
+2025-10-23T01:27:40.064588,Premier League - England,Brighton and Hove Albion,Leeds United,2025-11-01T15:00:00Z,h2h,4.0,4.0
+2025-10-23T01:27:40.064588,Premier League - England,Fulham,Wolverhampton Wanderers,2025-11-01T15:00:00Z,h2h,4.0,4.0
+2025-10-23T01:27:40.064588,Premier League - England,Nottingham Forest,Manchester United,2025-11-01T15:00:00Z,h2h,4.0,4.0
+2025-10-23T01:27:40.064588,Premier League - England,Tottenham Hotspur,Chelsea,2025-11-01T17:30:00Z,h2h,4.0,4.0
+2025-10-23T01:27:40.064588,Premier League - England,Liverpool,Aston Villa,2025-11-01T20:00:00Z,h2h,4.0,4.0
+2025-10-23T01:27:40.064588,Premier League - England,West Ham United,Newcastle United,2025-11-02T14:00:00Z,h2h,4.0,4.0
+2025-10-23T01:27:40.064588,Premier League - England,Manchester City,Bournemouth,2025-11-02T16:30:00Z,h2h,4.0,4.0
+2025-10-23T01:27:40.064588,Premier League - England,Sunderland,Everton,2025-11-03T20:00:00Z,h2h,4.0,4.0
+2025-10-23T01:27:40.064588,Liga Portugal - Portugal,Alverca,Gil Vicente,2025-10-24T19:15:00Z,h2h,5.0,5.0
+2025-10-23T01:27:40.064588,Liga Portugal - Portugal,Santa Clara,AVS Futebol SAD,2025-10-25T17:00:00Z,h2h,4.0,4.0
+2025-10-23T01:27:40.064588,Liga Portugal - Portugal,Benfica,Arouca,2025-10-25T19:30:00Z,h2h,4.0,4.0
+2025-10-23T01:27:40.064588,Liga Portugal - Portugal,CF Estrela,Rio Ave FC,2025-10-25T19:30:00Z,h2h,4.0,4.0
+2025-10-23T01:27:40.064588,Liga Portugal - Portugal,Estoril,Nacional,2025-10-26T15:30:00Z,h2h,5.0,5.0
+2025-10-23T01:27:40.064588,Liga Portugal - Portugal,Famalicão,Vitória SC,2025-10-26T15:30:00Z,h2h,5.0,5.0
+2025-10-23T01:27:40.064588,Liga Portugal - Portugal,Tondela,Sporting Lisbon,2025-10-26T18:00:00Z,h2h,5.0,5.0
+2025-10-23T01:27:40.064588,Liga Portugal - Portugal,Braga,Casa Pia,2025-10-26T20:30:00Z,h2h,5.0,5.0
+2025-10-23T01:27:40.064588,Liga Portugal - Portugal,Moreirense FC,FC Porto,2025-10-27T20:15:00Z,h2h,5.0,5.0
+2025-10-23T01:27:40.064588,Ligue 1 - France,Paris FC,Nantes,2025-10-24T18:45:00Z,h2h,5.0,5.0
+2025-10-23T01:27:40.064588,Ligue 1 - France,Brest,Paris Saint Germain,2025-10-25T15:00:00Z,h2h,5.0,5.0
+2025-10-23T01:27:40.064588,Ligue 1 - France,AS Monaco,Toulouse,2025-10-25T17:00:00Z,h2h,5.0,5.0
+2025-10-23T01:27:40.064588,Ligue 1 - France,RC Lens,Marseille,2025-10-25T19:05:00Z,h2h,5.0,5.0
+2025-10-23T01:27:40.064588,Ligue 1 - France,Lille,Metz,2025-10-26T14:00:00Z,h2h,5.0,5.0
+2025-10-23T01:27:40.064588,Ligue 1 - France,Angers,Lorient,2025-10-26T16:15:00Z,h2h,5.0,5.0
+2025-10-23T01:27:40.064588,Ligue 1 - France,Auxerre,Le Havre,2025-10-26T16:15:00Z,h2h,5.0,5.0
+2025-10-23T01:27:40.064588,Ligue 1 - France,Rennes,Nice,2025-10-26T16:15:00Z,h2h,5.0,5.0
+2025-10-23T01:27:40.064588,Ligue 1 - France,Lyon,Strasbourg,2025-10-26T19:45:00Z,h2h,5.0,5.0
+2025-10-23T01:27:40.064588,Ligue 1 - France,Le Havre,Brest,2025-10-29T18:00:00Z,h2h,5.0,5.0
+2025-10-23T01:27:40.064588,Ligue 1 - France,Nice,Lille,2025-10-29T18:00:00Z,h2h,5.0,5.0
+2025-10-23T01:27:40.064588,Ligue 1 - France,Lorient,Paris Saint Germain,2025-10-29T18:00:00Z,h2h,5.0,5.0
+2025-10-23T01:27:40.064588,Ligue 1 - France,Metz,RC Lens,2025-10-29T18:00:00Z,h2h,5.0,5.0
+2025-10-23T01:27:40.064588,Ligue 1 - France,Nantes,AS Monaco,2025-10-29T20:05:00Z,h2h,5.0,5.0
+2025-10-23T01:27:40.064588,Ligue 1 - France,Marseille,Angers,2025-10-29T20:05:00Z,h2h,5.0,5.0
+2025-10-23T01:27:40.064588,Ligue 1 - France,Strasbourg,Auxerre,2025-10-29T20:05:00Z,h2h,5.0,5.0
+2025-10-23T01:27:40.064588,Ligue 1 - France,Paris FC,Lyon,2025-10-29T20:05:00Z,h2h,5.0,5.0
+2025-10-23T01:27:40.064588,Ligue 1 - France,Toulouse,Rennes,2025-10-29T20:05:00Z,h2h,5.0,5.0
